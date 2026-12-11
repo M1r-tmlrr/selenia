@@ -44,6 +44,8 @@
 
 ## Gereksinimler
 - Windows 10 veya 11 (.NET Framework 4.8; Windows'ta zaten yüklü)
+
+> **Windows 11 desteği deneyseldir.** Selenia Windows 10'da test edilmiştir. Windows 11'de görev çubuğu, sistem tepsisi ve Başlat menüsü ile ilgili bazı özellikler beklendiği gibi çalışmayabilir. Bir sorunla karşılaşırsan [Issues](../../issues) bölümünden Windows sürümünle birlikte bildir.
 - Android 8.0 veya üstü
 
 ## Hata bildirimi
