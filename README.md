@@ -17,7 +17,7 @@
 
 ## Özellikler
 
-**Bilgisayar (Windows 10/11)**
+**Bilgisayar (Windows 10)**
 - **Ada:** ekranın üst kenarında bir çentik. Üzerine gelince sekmeli bir karta dönüşür: Yapay Zekâ, Notlar, Zamanlayıcı, Takvim, Hava, Müzik, Kontrol
 - **Dock ve görev çubuğu:** cam efektli, canlı pencere önizlemeli, uygulama araması olan başlat paneli
 - **Müzik:** çalan şarkı, kapak, ilerleme çubuğu ve ekolayzer
@@ -43,10 +43,10 @@
 > Telefon ile bilgisayar arasındaki bağlantı yalnızca yerel ağda çalışır. Bildirimler şifreli gönderilir; aradaki sunucu içeriklerini göremez.
 
 ## Gereksinimler
-- Windows 10 veya 11 (.NET Framework 4.8; Windows'ta zaten yüklü)
-
-> **Windows 11 desteği deneyseldir.** Selenia Windows 10'da test edilmiştir. Windows 11'de görev çubuğu, sistem tepsisi ve Başlat menüsü ile ilgili bazı özellikler beklendiği gibi çalışmayabilir. Bir sorunla karşılaşırsan [Issues](../../issues) bölümünden Windows sürümünle birlikte bildir.
+- **Windows 10** (.NET Framework 4.8; Windows'ta zaten yüklü)
 - Android 8.0 veya üstü
+
+> **Windows 11 desteği yakında.** Selenia şu anda yalnızca Windows 10'da destekleniyor. Windows 11'de temalar ve cam efektleri düzgün çalışmıyor; Windows 11 uyumlu sürüm üzerinde çalışılıyor.
 
 ## Hata bildirimi
 Bir sorunla karşılaşırsan [Issues](../../issues) bölümünden bildir.
