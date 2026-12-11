@@ -23,7 +23,7 @@
 - **Müzik:** çalan şarkı, kapak, ilerleme çubuğu ve ekolayzer
 - **Kontrol:** ses, monitör parlaklığı, Bluetooth / Wi-Fi, mikrofon, karanlık mod
 - **Oyun modu:** tam ekran oyunlarda gizlenir; FPS ve sıcaklık gösteren küçük bir HUD açar
-- **Claude Code bildirimleri:** görev bitince veya onay beklerken adada bildirim gösterir
+- **Yapay zekâ ajanları:** Claude Code, Codex ve Gemini CLI görev bitirince ya da onay beklerken adada ve telefonda bildirim; Ayarlar › Bağlantılar'dan tek tıkla bağlanır
 - **Temalar:** 11 yüzey, 13 vurgu rengi, kış teması (kar efekti)
 
 **Telefon (Android 8+)**
